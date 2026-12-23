@@ -14,7 +14,8 @@
  *   </div>
  * The dock is in column-reverse order: the banner sits on the player edge and the toast
  * stacks 12 px above it. The region never takes focus; the action is reachable through
- * the region. Errors use role="alert" on the toast. 5 s, paused on hover and focus.
+ * the region. Errors use role="alert" on the toast. 5 s, paused on hover and focus. The
+ * message wraps onto further lines (a short card, not a pill) when one line is not enough.
  */
 
 .hs-toast-region {
@@ -31,10 +32,10 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  height: 48px;
-  padding: 0 6px 0 16px;
+  min-height: 48px;
+  padding: 8px 6px 8px 16px;
   box-sizing: border-box;
-  border-radius: var(--hs-radius-full);
+  border-radius: 24px;
   font: 400 14px var(--hs-font-body);
   color: var(--hs-toast-fg);
   background: var(--hs-toast-bg);
@@ -50,9 +51,8 @@
 .hs-toast__message {
   flex: 1;
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Flat text button: 32 px, weight 600, inherits the toast's ink. */

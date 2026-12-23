@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.14] - 2026-12-23
+
+### Changed
+
+- `.hs-toast` grows to fit its message instead of truncating it to one line: the message
+  wraps (up to three lines in practice) and the toast takes 24 px corners when it does.
+  A one-line toast looks as before.
+
 ## [0.2.13] - 2026-10-26
 
 ### Fixed
