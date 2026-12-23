@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.15] - 2026-12-23
+
+### Changed
+
+- Home section headers and shelves sit on the page title's line: 24 px from the view
+  edge, 16 px on phones (was 32 px and 14 px).
+
 ## [0.2.14] - 2026-12-23
 
 ### Changed

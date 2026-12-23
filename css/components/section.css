@@ -51,7 +51,8 @@
 }
 
 .hs-home-section .hs-section-header {
-  padding: 0 24px 8px 32px;
+  /* The Home inset equals the Home title's inset: 24 px from the view edge. */
+  padding: 0 24px 8px 24px;
   /* border-box counts the padding in: 36 px line + 8 px padding (l13, k33). */
   min-height: 44px;
 }
@@ -75,20 +76,21 @@
   overflow-x: auto;
   /* The card's hover tile is drawn 8 px outside the cover; the scrollport
      keeps that room so the tile is never clipped (fc5-diff). */
-  padding: 8px 32px 14px;
+  padding: 8px 24px 14px;
   margin: -8px 0;
   scrollbar-width: none;
 }
 
 @media (max-width: 720px) {
   .hs-home-section .hs-section-header {
-    padding: 0 14px 6px;
+    /* The Home inset equals the Home title's inset: 16 px on phones. */
+    padding: 0 16px 6px;
   }
 
   .hs-shelf {
     grid-auto-columns: 140px;
     gap: 14px;
-    padding: 8px 14px 12px;
+    padding: 8px 16px 12px;
   }
 
   .hs-shelf__button {
