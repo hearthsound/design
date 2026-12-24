@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.16] - 2026-12-24
+
+### Changed
+
+- Synced lyrics move smoothly instead of jumping. The panel clips with no scrollbar and
+  the column slides by `--hs-lyrics-offset` on the new `--hs-duration-lyrics` token
+  (500 ms, 0 ms under reduced motion); lines fade colour and opacity on the same timeline.
+  `.hs-lyrics--instant` skips the transition for first placement, resizes and browsing.
+
 ## [0.2.15] - 2026-12-23
 
 ### Changed

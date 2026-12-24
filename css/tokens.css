@@ -100,6 +100,7 @@
   --hs-duration-dialog: 260ms;
   --hs-duration-page: 240ms;
   --hs-duration-player: 320ms;
+  --hs-duration-lyrics: 500ms;
 
   /* f15, f15c - artwork never carries a shadow; artist images are round. */
   --hs-art-shadow: none;
@@ -127,6 +128,7 @@
     --hs-duration-dialog: 0ms;
     --hs-duration-page: 0ms;
     --hs-duration-player: 0ms;
+    --hs-duration-lyrics: 0ms;
   }
 }
 
