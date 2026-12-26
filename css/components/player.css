@@ -504,6 +504,17 @@ a.hs-now-playing__context:hover {
   text-decoration: underline;
 }
 
+.hs-now-playing__context .hs-icon {
+  flex: none;
+}
+
+.hs-now-playing__context > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .hs-now-playing__queue-bar {
   position: sticky;
   top: 0;
@@ -519,9 +530,11 @@ a.hs-now-playing__context:hover {
 }
 
 .hs-now-playing__queue-heading {
+  grid-column: 1 / -1;
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
   min-height: 40px;
   padding: 12px 12px 4px;
 }
@@ -530,12 +543,21 @@ a.hs-now-playing__context:hover {
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
   margin: 0;
   font: 700 15px/1.35 var(--hs-font-body);
 }
 
+.hs-now-playing__queue-heading h3 > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .hs-now-playing__queue-heading .hs-icon {
   --hs-icon-size: 16px;
+  flex: none;
 }
 
 .hs-now-playing__queue-note {

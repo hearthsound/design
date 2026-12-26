@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.18] - 2026-12-26
+
+### Changed
+
+- The now-playing queue heading spans the whole queue row and its station title
+  ellipsizes on one line; the context line's icon does not shrink.
+- Removed the Stop Radio control from the now-playing specimen.
+
 ## [0.2.17] - 2026-12-25
 
 ### Added
