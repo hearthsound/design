@@ -408,4 +408,18 @@
       </div>
     </div>
   </div>
+
+  <h3>Radio queue bar, heading, notes and lyrics loading</h3>
+  <div style="width: 420px; border-radius: 12px; overflow: hidden; background: var(--hs-view-bg);">
+    <div class="hs-now-playing__queue-bar">
+      <label class="hs-choice"><span>Autoplay</span><span class="hs-switch" role="switch" aria-checked="true" aria-label="Autoplay"></span></label>
+      <button class="hs-button hs-button--flat" type="button">Stop Radio</button>
+    </div>
+    <div class="hs-now-playing__panel" style="min-height: 220px; display: flex; flex-direction: column;">
+      <p class="hs-now-playing__context"><svg class="hs-icon" aria-hidden="true"><use href="../dist/icons.svg#custom-radio"/></svg>Night Signal Radio</p>
+      <div class="hs-now-playing__queue-heading"><h3><svg class="hs-icon" aria-hidden="true"><use href="../dist/icons.svg#custom-radio"/></svg>Night Signal Radio</h3></div>
+      <p class="hs-now-playing__queue-note">Songs from this station appear here as they play.</p>
+      <div class="hs-now-playing__lyrics-loading"><span class="hs-spinner"></span><span class="hs-visually-hidden" role="status">Loading lyrics...</span></div>
+    </div>
+  </div>
 </section>

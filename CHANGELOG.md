@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.17] - 2026-12-25
+
+### Added
+
+- `custom-radio` icon.
+- k15b station card pieces: `.hs-card--station`, `.hs-card__badge`, and the
+  play disc visible while busy or playing.
+- Radio now-playing parts: `.hs-now-playing__context`,
+  `.hs-now-playing__queue-bar`, `.hs-now-playing__queue-heading`,
+  `.hs-now-playing__queue-note` and `.hs-now-playing__lyrics-loading`.
+
 ## [0.2.16] - 2026-12-24
 
 ### Changed

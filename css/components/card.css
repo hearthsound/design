@@ -228,6 +228,49 @@
 }
 
 /* ------------------------------------------------------------------ */
+/* k15b - station card                                                */
+/* ------------------------------------------------------------------ */
+
+.hs-card--station .hs-card__link {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  width: 100%;
+  text-align: inherit;
+}
+
+.hs-card--station .hs-card__play {
+  pointer-events: none;
+}
+
+.hs-card--station[aria-busy='true'] .hs-card__play,
+.hs-card--station.hs-card--playing .hs-card__play {
+  opacity: 1;
+  transform: none;
+}
+
+.hs-card__badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--hs-radius-full);
+  background: var(--hs-accent-bg);
+  color: var(--hs-accent-fg);
+}
+
+.hs-card__badge .hs-icon {
+  --hs-icon-size: 14px;
+}
+
+/* ------------------------------------------------------------------ */
 /* l10 - admin Overview cards                                         */
 /* ------------------------------------------------------------------ */
 

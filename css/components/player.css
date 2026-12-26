@@ -481,6 +481,77 @@
   text-align: right;
 }
 
+/* Radio: the now-playing context line, pinned queue bar, queue heading and
+ * notes, and the lyrics loading state. */
+.hs-now-playing__context {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: 600 13px/1.35 var(--hs-font-body);
+  color: var(--hs-fg-muted);
+}
+
+a.hs-now-playing__context {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.hs-now-playing__context:hover {
+  text-decoration: underline;
+}
+
+.hs-now-playing__queue-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 4px 12px;
+  box-sizing: border-box;
+  background: var(--hs-view-bg);
+  border-bottom: 1px solid var(--hs-border);
+}
+
+.hs-now-playing__queue-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 12px 12px 4px;
+}
+
+.hs-now-playing__queue-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font: 700 15px/1.35 var(--hs-font-body);
+}
+
+.hs-now-playing__queue-heading .hs-icon {
+  --hs-icon-size: 16px;
+}
+
+.hs-now-playing__queue-note {
+  padding: 12px;
+  font-size: 13px;
+  color: var(--hs-fg-muted);
+}
+
+.hs-now-playing__lyrics-loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
 /* ------------------------------------------------------------------ */
 /* l07 - middle widths (p20-r4: 1001-1100 px)                          */
 /* ------------------------------------------------------------------ */
